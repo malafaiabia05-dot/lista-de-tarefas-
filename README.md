@@ -1,20 +1,17 @@
-<<<<<<< HEAD
-# React + Vite
+# Lista de Tarefas
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplicação web de lista de tarefas feita em React (Vite) integrada à API REST do Back4App para salvar, listar e excluir tarefas.
 
-Currently, two official plugins are available:
+## Site publicado
+https://lista-de-tarefas-40v1zmu65-bias-projects-a6d4edcb.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## O que o projeto faz
+- Carrega as tarefas do Back4App ao abrir a página.
+- Adiciona novas tarefas e salva no Back4App.
+- Exclui tarefas e remove do Back4App.
+- Mantém as tarefas salvas após recarregar a página.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
-=======
-# lista-de-tarefas-
->>>>>>> a8f021d88f68608419be3d612a74409664d0a36e
+## Como rodar localmente
+1. Clone o repositório:
+   ```bash
+   git clone (https://github.com/malafaiabia05-dot/lista-de-tarefas-.git)
